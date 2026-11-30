@@ -547,5 +547,15 @@ footer{padding-block:28px 48px;border-top:1px solid var(--rule);color:var(--mute
 })();
 </script>
 
+<script data-goatcounter="https://kunalchevuri.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href]'); if(!a||a.classList.contains('pdf-link'))return;
+  var h=a.getAttribute('href'); if(!h||h.charAt(0)==='#')return;
+  var name=/^(papers|acceptances)\//.test(h)?h:(/^https?:/.test(h)?'out: '+h.replace(/^https?:\/\//,''):null);
+  if(!name||!window.goatcounter||!window.goatcounter.count)return;
+  window.goatcounter.count({path:name,title:(a.textContent||'').trim().slice(0,80),event:true});
+},true);
+</script>
 </body>
 </html>
